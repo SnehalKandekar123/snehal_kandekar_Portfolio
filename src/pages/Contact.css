@@ -1,0 +1,8 @@
+
+.contact-form{display:grid; gap:14px; max-width:720px}
+.row{display:grid; gap:8px}
+input, textarea{
+  background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.15);
+  color:#fff; padding:.8rem 1rem; border-radius:12px; outline:none
+}
+input:focus, textarea:focus{border-color:var(--primary)}

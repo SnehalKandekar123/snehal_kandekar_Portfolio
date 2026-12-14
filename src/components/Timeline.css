@@ -1,0 +1,11 @@
+
+.timeline{position:relative; display:grid; gap:24px}
+.tl-item{position:relative; padding-left:26px}
+.tl-item::before{content:""; position:absolute; left:7px; top:0; bottom:0; width:2px; background:linear-gradient(180deg, rgba(108,124,255,.6), transparent)}
+.tl-dot{position:absolute; left:0; top:8px; width:14px; height:14px; background:var(--primary); border-radius:50%; box-shadow:0 0 0 4px rgba(108,124,255,.2)}
+.tl-card{}
+.tl-top{display:flex; align-items:center; justify-content:space-between; gap:12px}
+.tl-time{color:var(--muted); font-weight:600}
+.tl-sub{color:var(--muted); margin-top:4px}
+.tl-desc{color:var(--muted)}
+.tl-list{margin:.5rem 0 0; padding-left:1rem; color:var(--muted)}

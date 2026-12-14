@@ -1,0 +1,6 @@
+
+.footer{border-top:1px solid rgba(255,255,255,.08); padding:30px 0; margin-top:40px; background:rgba(0,0,0,.1)}
+.fwrap{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap}
+.f-links{display:flex; gap:12px}
+.f-links a{color:var(--muted)}
+.f-links a:hover{color:#fff}
